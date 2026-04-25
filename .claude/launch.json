@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "hunch-site",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["/tmp/hunch-preview/serve.py"],
+      "port": 3456
+    }
+  ]
+}

@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10B981">
+  <meta name="description" content="Hunch — Nigeria's first binary opinion market. Pick Yes or No on politics, football, the economy, and culture. Correct positions collect.">
+  <meta property="og:type"        content="website">
+  <meta property="og:title"       content="Hunch — Nigeria's Binary Opinion Market">
+  <meta property="og:description" content="Take a position on Nigeria. Binary markets on politics, football, economy, and Afrobeats. Pick Yes or No. Correct positions collect.">
+  <meta property="og:image"       content="">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="shared.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <title>Hunch — Nigeria's Binary Opinion Market</title>
+</head>
+<body>
+
+<!-- ── NAVIGATION ─────────────────────────────────────────────── -->
+<nav class="nav" role="navigation" aria-label="Main navigation">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo">Hunch</a>
+    <div class="nav__links">
+      <a href="how-it-works.html" class="nav__link">How It Works</a>
+      <a href="markets.html"      class="nav__link">Markets</a>
+      <a href="leaderboard.html"  class="nav__link">Leaderboard</a>
+      <a href="#cta" class="btn btn--primary btn--sm">Get Early Access</a>
+    </div>
+    <button class="nav__hamburger" aria-label="Open navigation menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile overlay -->
+<div class="nav-overlay" role="dialog" aria-modal="true" aria-label="Navigation menu">
+  <button class="nav-overlay__close" aria-label="Close navigation menu">&#x2715;</button>
+  <a href="how-it-works.html" class="nav-overlay__link">How It Works</a>
+  <a href="markets.html"      class="nav-overlay__link">Markets</a>
+  <a href="leaderboard.html"  class="nav-overlay__link">Leaderboard</a>
+  <a href="#cta" class="btn btn--primary">Get Early Access</a>
+</div>
+
+<main>
+
+<!-- ── SECTION 1: HERO ────────────────────────────────────────── -->
+<section class="hero" aria-label="Hero">
+  <div class="container">
+    <div class="hero__grid">
+
+      <!-- Left: Copy -->
+      <div>
+        <div class="hero__badge">
+          <span>&#x26A1;</span> Now Open for Early Access
+        </div>
+        <h1 class="hero__title">Take a position<br>on Nigeria.</h1>
+        <p class="hero__sub">
+          Binary opinion markets on politics, football, the economy,
+          Afrobeats, and everything Nigeria debates daily.
+          Pick Yes or No. Fund your view. Correct positions collect.
+        </p>
+        <div class="hero__cta-row">
+          <a href="#cta" class="btn btn--primary btn--lg">Get Early Access &#x2192;</a>
+          <a href="markets.html" class="btn btn--ghost btn--lg">See Live Markets &#x2192;</a>
+        </div>
+        <p class="hero__disclaimer">
+          15% platform fee on all wallet deposits &nbsp;&#183;&nbsp; Secured payment &nbsp;&#183;&nbsp; Naira-native
+        </p>
+      </div>
+
+      <!-- Right: Floating market card -->
+      <div class="hero__card-wrap">
+        <article class="event-card hero-card" aria-label="Sample market card">
+          <div class="event-card__accent accent--politics"></div>
+          <div class="event-card__body">
+            <div class="event-card__top">
+              <span class="cat-badge cat-badge--politics">&#x1F3DB;&#xFE0F; Politics</span>
+              <span class="event-card__countdown" data-countdown="3888000000">45d</span>
+            </div>
+            <h3 class="event-card__title">Will Tinubu contest the 2027 presidential election?</h3>
+            <div class="market-bars">
+              <div class="market-bar">
+                <div class="market-bar__label-row">
+                  <span class="market-bar__label yes">YES</span>
+                  <span class="market-bar__pct yes">64%</span>
+                </div>
+                <div class="market-bar__track">
+                  <div class="market-bar__fill yes" data-width="64" style="width:64%"></div>
+                </div>
+              </div>
+              <div class="market-bar">
+                <div class="market-bar__label-row">
+                  <span class="market-bar__label no">NO</span>
+                  <span class="market-bar__pct no">36%</span>
+                </div>
+                <div class="market-bar__track">
+                  <div class="market-bar__fill no" data-width="36" style="width:36%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="event-card__footer">
+            <span class="event-card__participants">
+              <span class="live-dot"></span> 4,821 positions
+            </span>
+            <a href="#cta" class="event-card__cta">Fund My Position &#x2192;</a>
+          </div>
+        </article>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── SECTION 2: TICKER ──────────────────────────────────────── -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track">
+    <!-- Set 1 -->
+    <div class="ticker__item"><span class="ticker__dot"></span><span class="ticker__event">&#x1F3DB;&#xFE0F; Tinubu 2027 bid</span><span class="ticker__pct yes">YES 64%</span></div>
+    <div class="ticker__item"><span class="ticker__dot"></span><span class="ticker__event">&#x26BD; Super Eagles WC qual</span><span class="ticker__pct yes">YES 71%</span></div>
+    <div class="ticker__item"><span class="ticker__dot"></span><span class="ticker__event">&#x26BD; Osimhen AFCON top scorer</span><span class="ticker__pct yes">YES 82%</span></div>
+    <div class="ticker__item"><span class="ticker__dot"></span><span class="ticker__event">&#x1F4B0; Naira below &#x20A6;1,400</span><span class="ticker__pct no">NO 62%</span></div>
+    <div class="ticker__item"><span class="ticker__dot"></span><span class="ticker__event">&#x1F3DB;&#xFE0F; Peter Obi 2027 run</span><span class="ticker__pct yes">YES 71%</span></div>
+    <div class="ticker__item"><span class="ticker__dot"></span><span class="ticker__event">&#x1F3B5; Davido vs Burna Boy</span><span class="ticker__pct yes">YES 56%</span></div>
+    <div class="ticker__item"><span class="ticker__dot"></span><span class="ticker__event">&#x1F3DB;&#xFE0F; Rivers crisis S/Court</span><span class="ticker__pct yes">YES 78%</span></div>
+    <div class="ticker__item"><span class="ticker__dot"></span><span class="ticker__event">&#x1F4B0; Dangote 50% supply</span><span class="ticker__pct yes">YES 49%</span></div>
+    <div class="ticker__item"><span class="ticker__dot"></span><span class="ticker__event">&#x1F30D; ASUU strike H2 2025</span><span class="ticker__pct yes">YES 67%</span></div>
+    <div class="ticker__item"><span class="ticker__dot"></span><span class="ticker__event">&#x1F3B5; Wizkid album 2025</span><span class="ticker__pct yes">YES 74%</span></div>
+    <div class="ticker__item"><span class="ticker__dot"></span><span class="ticker__event">&#x26BD; Remo Stars NPFL title</span><span class="ticker__pct yes">YES 55%</span></div>
+    <div class="ticker__item"><span class="ticker__dot"></span><span class="ticker__event">&#x1F4B0; Nigeria inflation &lt;20%</span><span class="ticker__pct no">NO 69%</span></div>
+    <!-- Set 2 (duplicate for infinite loop) -->
+    <div class="ticker__item"><span class="ticker__dot"></span><span class="ticker__event">&#x1F3DB;&#xFE0F; Tinubu 2027 bid</span><span class="ticker__pct yes">YES 64%</span></div>
+    <div class="ticker__item"><span class="ticker__dot"></span><span class="ticker__event">&#x26BD; Super Eagles WC qual</span><span class="ticker__pct yes">YES 71%</span></div>
+    <div class="ticker__item"><span class="ticker__dot"></span><span class="ticker__event">&#x26BD; Osimhen AFCON top scorer</span><span class="ticker__pct yes">YES 82%</span></div>
+    <div class="ticker__item"><span class="ticker__dot"></span><span class="ticker__event">&#x1F4B0; Naira below &#x20A6;1,400</span><span class="ticker__pct no">NO 62%</span></div>
+    <div class="ticker__item"><span class="ticker__dot"></span><span class="ticker__event">&#x1F3DB;&#xFE0F; Peter Obi 2027 run</span><span class="ticker__pct yes">YES 71%</span></div>
+    <div class="ticker__item"><span class="ticker__dot"></span><span class="ticker__event">&#x1F3B5; Davido vs Burna Boy</span><span class="ticker__pct yes">YES 56%</span></div>
+    <div class="ticker__item"><span class="ticker__dot"></span><span class="ticker__event">&#x1F3DB;&#xFE0F; Rivers crisis S/Court</span><span class="ticker__pct yes">YES 78%</span></div>
+    <div class="ticker__item"><span class="ticker__dot"></span><span class="ticker__event">&#x1F4B0; Dangote 50% supply</span><span class="ticker__pct yes">YES 49%</span></div>
+    <div class="ticker__item"><span class="ticker__dot"></span><span class="ticker__event">&#x1F30D; ASUU strike H2 2025</span><span class="ticker__pct yes">YES 67%</span></div>
+    <div class="ticker__item"><span class="ticker__dot"></span><span class="ticker__event">&#x1F3B5; Wizkid album 2025</span><span class="ticker__pct yes">YES 74%</span></div>
+    <div class="ticker__item"><span class="ticker__dot"></span><span class="ticker__event">&#x26BD; Remo Stars NPFL title</span><span class="ticker__pct yes">YES 55%</span></div>
+    <div class="ticker__item"><span class="ticker__dot"></span><span class="ticker__event">&#x1F4B0; Nigeria inflation &lt;20%</span><span class="ticker__pct no">NO 69%</span></div>
+  </div>
+</div>
+
+<!-- ── SECTION 3: MARKET STATISTICS ──────────────────────────── -->
+<section class="section" aria-label="Market statistics">
+  <div class="container" style="position:relative;">
+    <div class="stats-row">
+      <div class="stat-divider stat-divider--1"></div>
+      <div class="stat-divider stat-divider--2"></div>
+
+      <div class="stat-block reveal">
+        <span class="stat-block__number" data-counter data-target="3.63" data-prefix="$" data-suffix="B">$3.63B</span>
+        <p class="stat-block__label">Nigeria's prediction &amp; gambling market in 2025</p>
+        <p class="stat-block__source">— THISDAY / iGamingToday</p>
+      </div>
+
+      <div class="stat-block reveal">
+        <span class="stat-block__number" data-counter data-target="60" data-suffix="M+">60M+</span>
+        <p class="stat-block__label">Nigerians backing opinions with money every day</p>
+        <p class="stat-block__source">— Cross River Lottery Agency</p>
+      </div>
+
+      <div class="stat-block reveal">
+        <span class="stat-block__number text-white">0</span>
+        <p class="stat-block__label">Structured binary opinion markets in Nigeria</p>
+        <p class="stat-block__source">— Until Hunch.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SECTION 4: HOW IT WORKS PREVIEW ───────────────────────── -->
+<section class="section" style="padding-top:0;" aria-label="How it works preview">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:48px;">
+      <span class="section-label">How It Works</span>
+      <h2 class="section-title">Three steps. That is all.</h2>
+    </div>
+
+    <div class="steps-grid">
+      <div class="step-connector" aria-hidden="true"></div>
+
+      <div class="step-card reveal">
+        <div class="step-number">01</div>
+        <p class="step-card__eyebrow">Browse</p>
+        <h3 class="step-card__title">Browse what Nigeria<br>is debating.</h3>
+        <p class="step-card__body">
+          Live markets on politics, football, the economy, Afrobeats,
+          and culture. Every event has a verified resolution source —
+          INEC, CAF, NBS, Africa Magic. Close dates are fixed. No ambiguity.
+        </p>
+      </div>
+
+      <div class="step-card reveal">
+        <div class="step-number">02</div>
+        <p class="step-card__eyebrow">Position</p>
+        <h3 class="step-card__title">Pick Yes or No.<br>Fund your view.</h3>
+        <p class="step-card__body">
+          Select your outcome. Deposit in Naira via secured payment.
+          Hunch charges a 15% platform fee — visible, upfront, no hidden
+          spread. You compete against other users. Not the platform.
+        </p>
+      </div>
+
+      <div class="step-card reveal">
+        <div class="step-number">03</div>
+        <p class="step-card__eyebrow">Collect</p>
+        <h3 class="step-card__title">Event resolves.<br>Correct positions pay.</h3>
+        <p class="step-card__body">
+          Outcomes are verified against a trusted public source and published
+          with full citation. The correct side splits the funded pot
+          proportional to their position. Payouts are instant.
+        </p>
+      </div>
+    </div>
+
+    <div class="text-center" style="margin-top:40px;">
+      <a href="how-it-works.html" class="btn btn--ghost">See Full Walkthrough &#x2192;</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── SECTION 5: FEATURED MARKETS ───────────────────────────── -->
+<section class="section" aria-label="Featured markets">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:48px;">
+      <span class="section-label">Live Markets</span>
+      <h2 class="section-title">A market for every opinion Nigeria holds.</h2>
+      <p class="section-sub section-sub--center">
+        Politics, football, the economy, music, culture — if Nigeria is talking about it, Hunch has a market for it.
+      </p>
+    </div>
+
+    <div class="cards-grid">
+
+      <!-- Card 1: Politics -->
+      <article class="event-card reveal" data-category="politics">
+        <div class="event-card__accent accent--politics"></div>
+        <div class="event-card__body">
+          <div class="event-card__top">
+            <span class="cat-badge cat-badge--politics">&#x1F3DB;&#xFE0F; Politics</span>
+            <span class="event-card__countdown" data-countdown="3283200000">38d</span>
+          </div>
+          <h3 class="event-card__title">Will Peter Obi announce a 2027 presidential run before Q4 2025?</h3>
+          <div class="market-bars">
+            <div class="market-bar">
+              <div class="market-bar__label-row">
+                <span class="market-bar__label yes">YES</span>
+                <span class="market-bar__pct yes">71%</span>
+              </div>
+              <div class="market-bar__track"><div class="market-bar__fill yes" data-width="71"></div></div>
+            </div>
+            <div class="market-bar">
+              <div class="market-bar__label-row">
+                <span class="market-bar__label no">NO</span>
+                <span class="market-bar__pct no">29%</span>
+              </div>
+              <div class="market-bar__track"><div class="market-bar__fill no" data-width="29"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="event-card__footer">
+          <span class="event-card__participants"><span class="live-dot"></span> 2,190 positions</span>
+          <a href="#cta" class="event-card__cta">Take a Position &#x2192;</a>
+        </div>
+      </article>
+
+      <!-- Card 2: Football -->
+      <article class="event-card reveal" data-category="football">
+        <div class="event-card__accent accent--football"></div>
+        <div class="event-card__body">
+          <div class="event-card__top">
+            <span class="cat-badge cat-badge--football">&#x26BD; Football</span>
+            <span class="event-card__countdown urgent" data-countdown="1555200000">18d</span>
+          </div>
+          <h3 class="event-card__title">Will Victor Osimhen finish as AFCON 2025 top scorer?</h3>
+          <div class="market-bars">
+            <div class="market-bar">
+              <div class="market-bar__label-row">
+                <span class="market-bar__label yes">YES</span>
+                <span class="market-bar__pct yes">82%</span>
+              </div>
+              <div class="market-bar__track"><div class="market-bar__fill yes" data-width="82"></div></div>
+            </div>
+            <div class="market-bar">
+              <div class="market-bar__label-row">
+                <span class="market-bar__label no">NO</span>
+                <span class="market-bar__pct no">18%</span>
+              </div>
+              <div class="market-bar__track"><div class="market-bar__fill no" data-width="18"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="event-card__footer">
+          <span class="event-card__participants"><span class="live-dot"></span> 6,720 positions</span>
+          <a href="#cta" class="event-card__cta">Take a Position &#x2192;</a>
+        </div>
+      </article>
+
+      <!-- Card 3: Economy -->
+      <article class="event-card reveal" data-category="economy">
+        <div class="event-card__accent accent--economy"></div>
+        <div class="event-card__body">
+          <div class="event-card__top">
+            <span class="cat-badge cat-badge--economy">&#x1F4B0; Economy</span>
+            <span class="event-card__countdown" data-countdown="3888000000">45d</span>
+          </div>
+          <h3 class="event-card__title">Will the naira stay below &#x20A6;1,400/USD for 30 consecutive days?</h3>
+          <div class="market-bars">
+            <div class="market-bar">
+              <div class="market-bar__label-row">
+                <span class="market-bar__label yes">YES</span>
+                <span class="market-bar__pct yes">38%</span>
+              </div>
+              <div class="market-bar__track"><div class="market-bar__fill yes" data-width="38"></div></div>
+            </div>
+            <div class="market-bar">
+              <div class="market-bar__label-row">
+                <span class="market-bar__label no">NO</span>
+                <span class="market-bar__pct no">62%</span>
+              </div>
+              <div class="market-bar__track"><div class="market-bar__fill no" data-width="62"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="event-card__footer">
+          <span class="event-card__participants"><span class="live-dot"></span> 3,102 positions</span>
+          <a href="#cta" class="event-card__cta">Take a Position &#x2192;</a>
+        </div>
+      </article>
+
+      <!-- Card 4: Entertainment -->
+      <article class="event-card reveal" data-category="entertainment">
+        <div class="event-card__accent accent--entertainment"></div>
+        <div class="event-card__body">
+          <div class="event-card__top">
+            <span class="cat-badge cat-badge--entertainment">&#x1F3B5; Entertainment</span>
+            <span class="event-card__countdown" data-countdown="2592000000">30d</span>
+          </div>
+          <h3 class="event-card__title">Will Davido's 2025 album outsell Burna Boy on Nigerian streaming charts?</h3>
+          <div class="market-bars">
+            <div class="market-bar">
+              <div class="market-bar__label-row">
+                <span class="market-bar__label yes">YES</span>
+                <span class="market-bar__pct yes">56%</span>
+              </div>
+              <div class="market-bar__track"><div class="market-bar__fill yes" data-width="56"></div></div>
+            </div>
+            <div class="market-bar">
+              <div class="market-bar__label-row">
+                <span class="market-bar__label no">NO</span>
+                <span class="market-bar__pct no">44%</span>
+              </div>
+              <div class="market-bar__track"><div class="market-bar__fill no" data-width="44"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="event-card__footer">
+          <span class="event-card__participants"><span class="live-dot"></span> 4,321 positions</span>
+          <a href="#cta" class="event-card__cta">Take a Position &#x2192;</a>
+        </div>
+      </article>
+
+      <!-- Card 5: Politics -->
+      <article class="event-card reveal" data-category="politics">
+        <div class="event-card__accent accent--politics"></div>
+        <div class="event-card__body">
+          <div class="event-card__top">
+            <span class="cat-badge cat-badge--politics">&#x1F3DB;&#xFE0F; Politics</span>
+            <span class="event-card__countdown urgent" data-countdown="1036800000">12d</span>
+          </div>
+          <h3 class="event-card__title">Will the Rivers State political crisis reach the Supreme Court before mid-2025?</h3>
+          <div class="market-bars">
+            <div class="market-bar">
+              <div class="market-bar__label-row">
+                <span class="market-bar__label yes">YES</span>
+                <span class="market-bar__pct yes">78%</span>
+              </div>
+              <div class="market-bar__track"><div class="market-bar__fill yes" data-width="78"></div></div>
+            </div>
+            <div class="market-bar">
+              <div class="market-bar__label-row">
+                <span class="market-bar__label no">NO</span>
+                <span class="market-bar__pct no">22%</span>
+              </div>
+              <div class="market-bar__track"><div class="market-bar__fill no" data-width="22"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="event-card__footer">
+          <span class="event-card__participants"><span class="live-dot"></span> 4,502 positions</span>
+          <a href="#cta" class="event-card__cta">Take a Position &#x2192;</a>
+        </div>
+      </article>
+
+      <!-- Card 6: Reality TV — Closing Soon -->
+      <article class="event-card reveal" data-category="reality-tv">
+        <div class="event-card__accent accent--reality-tv"></div>
+        <div class="event-card__body">
+          <div class="event-card__top">
+            <span class="cat-badge cat-badge--reality-tv">&#x1F4FA; Reality TV</span>
+            <span class="badge-hot">&#x1F525; Closing Soon</span>
+          </div>
+          <span class="event-card__countdown urgent" data-countdown="259200000" style="font-size:12px;color:#F59E0B;">3d remaining</span>
+          <h3 class="event-card__title">Which housemate will be evicted next on BBNaija Season 10?</h3>
+          <div class="market-bars">
+            <div class="market-bar">
+              <div class="market-bar__label-row">
+                <span class="market-bar__label yes" style="color:#EC4899;">TENI</span>
+                <span class="market-bar__pct yes" style="color:#EC4899;">44%</span>
+              </div>
+              <div class="market-bar__track">
+                <div class="market-bar__fill yes" data-width="44" style="background:#EC4899;"></div>
+              </div>
+            </div>
+            <div class="market-bar">
+              <div class="market-bar__label-row">
+                <span class="market-bar__label yes" style="color:#7C3AED;">CHIKE</span>
+                <span class="market-bar__pct yes" style="color:#7C3AED;">31%</span>
+              </div>
+              <div class="market-bar__track">
+                <div class="market-bar__fill yes" data-width="31" style="background:#7C3AED;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="event-card__footer">
+          <span class="event-card__participants"><span class="live-dot"></span> 11,402 positions</span>
+          <a href="#cta" class="event-card__cta">Take a Position &#x2192;</a>
+        </div>
+      </article>
+
+    </div><!-- /cards-grid -->
+
+    <div class="text-center" style="margin-top:40px;">
+      <a href="markets.html" class="btn btn--ghost">View All Markets &#x2192;</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── SECTION 6: THE DIFFERENCE ─────────────────────────────── -->
+<section class="section" style="background:var(--card);border-top:1px solid var(--card-border);border-bottom:1px solid var(--card-border);" aria-label="Why Hunch">
+  <div class="container">
+    <div class="diff-grid">
+
+      <!-- Left: Copy -->
+      <div>
+        <span class="section-label">Why Hunch</span>
+        <h2 class="section-title" style="font-size:clamp(28px,3.5vw,42px);">
+          Opinion markets existed<br>before Hunch.<br>
+          They just didn't work<br>for Nigeria.
+        </h2>
+        <p class="section-sub" style="margin-bottom:24px;">
+          Betting apps are built to profit from your losses.
+          Binary options demand USD and hide the spread.
+          Hunch charges one visible fee and gets out of the way.
+        </p>
+        <blockquote class="diff-pullquote reveal">
+          "The best predictor in Nigeria has no way to prove it.<br>Until now."
+        </blockquote>
+      </div>
+
+      <!-- Right: Table -->
+      <div class="reveal">
+        <table class="compare-table" role="table" aria-label="Hunch vs competitors">
+          <thead>
+            <tr>
+              <th>Dimension</th>
+              <th>Betting Apps</th>
+              <th>Binary Options</th>
+              <th class="hunch-col">Hunch</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Event categories</td>
+              <td>Sports only</td>
+              <td>Forex / Crypto</td>
+              <td class="hunch-cell">Everything</td>
+            </tr>
+            <tr>
+              <td>Currency</td>
+              <td>Naira</td>
+              <td>USD / Crypto</td>
+              <td class="hunch-cell">Naira</td>
+            </tr>
+            <tr>
+              <td>Who you face</td>
+              <td>The house</td>
+              <td>The spread</td>
+              <td class="hunch-cell">Other users</td>
+            </tr>
+            <tr>
+              <td>Platform fee</td>
+              <td>15–25% hidden</td>
+              <td>Hidden</td>
+              <td class="hunch-cell">15% visible</td>
+            </tr>
+            <tr>
+              <td>Politics / 2027 elections</td>
+              <td class="no-icon">&#x2717;</td>
+              <td class="no-icon">&#x2717;</td>
+              <td class="hunch-cell yes-icon">&#x2713;</td>
+            </tr>
+            <tr>
+              <td>Entertainment / culture</td>
+              <td class="no-icon">&#x2717;</td>
+              <td class="no-icon">&#x2717;</td>
+              <td class="hunch-cell yes-icon">&#x2713;</td>
+            </tr>
+            <tr>
+              <td>Public accuracy record</td>
+              <td class="no-icon">&#x2717;</td>
+              <td class="no-icon">&#x2717;</td>
+              <td class="hunch-cell yes-icon">&#x2713;</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── SECTION 7: REPUTATION PREVIEW ────────────────────────── -->
+<section class="section" aria-label="Public record">
+  <div class="container">
+    <div class="text-center">
+      <span class="section-label">Public Record</span>
+      <h2 class="section-title">Every correct call<br>builds your record.</h2>
+      <p class="section-sub section-sub--center">
+        Your accuracy is permanent, visible, and verifiable.
+        The market remembers who called it right.
+      </p>
+    </div>
+
+    <!-- Sample analyst card (centred) -->
+    <div style="display:flex;justify-content:center;margin-bottom:56px;">
+      <div style="max-width:480px;width:100%;">
+        <div class="info-card reveal" style="border-color:var(--green);">
+          <div style="display:flex;align-items:center;gap:16px;margin-bottom:20px;">
+            <div class="profile-avatar" style="width:56px;height:56px;font-size:20px;">T</div>
+            <div>
+              <div style="font-size:17px;font-weight:800;color:var(--text-1);">Tunde_Analyst</div>
+              <span class="tier-badge tier-badge--expert">&#x1F535; Expert Analyst</span>
+            </div>
+            <div style="margin-left:auto;text-align:right;">
+              <div style="font-size:26px;font-weight:800;color:var(--green);">78%</div>
+              <div style="font-size:11px;color:var(--text-3);font-weight:600;text-transform:uppercase;">Accuracy</div>
+            </div>
+          </div>
+          <div class="acc-bars">
+            <div class="acc-bar">
+              <span class="acc-bar__label">Politics</span>
+              <div class="acc-bar__track"><div class="acc-bar__fill" data-width="82"></div></div>
+              <div class="acc-bar__right"><span class="acc-bar__pct">82%</span></div>
+            </div>
+            <div class="acc-bar">
+              <span class="acc-bar__label">Economy</span>
+              <div class="acc-bar__track"><div class="acc-bar__fill" data-width="79"></div></div>
+              <div class="acc-bar__right"><span class="acc-bar__pct">79%</span></div>
+            </div>
+            <div class="acc-bar">
+              <span class="acc-bar__label">Football</span>
+              <div class="acc-bar__track"><div class="acc-bar__fill" data-width="68"></div></div>
+              <div class="acc-bar__right"><span class="acc-bar__pct">68%</span></div>
+            </div>
+          </div>
+          <div style="display:flex;gap:12px;margin-top:20px;flex-wrap:wrap;">
+            <div style="flex:1;background:rgba(16,185,129,0.08);border-radius:10px;padding:12px;text-align:center;">
+              <div style="font-size:20px;font-weight:800;color:var(--green);">142</div>
+              <div style="font-size:11px;color:var(--text-3);text-transform:uppercase;font-weight:600;">Markets</div>
+            </div>
+            <div style="flex:1;background:rgba(16,185,129,0.08);border-radius:10px;padding:12px;text-align:center;">
+              <div style="font-size:20px;font-weight:800;color:var(--green);">14&#x1F525;</div>
+              <div style="font-size:11px;color:var(--text-3);text-transform:uppercase;font-weight:600;">Streak</div>
+            </div>
+            <div style="flex:1;background:rgba(16,185,129,0.08);border-radius:10px;padding:12px;text-align:center;">
+              <div style="font-size:20px;font-weight:800;color:var(--green);">&#x20A6;124k</div>
+              <div style="font-size:11px;color:var(--text-3);text-transform:uppercase;font-weight:600;">Earned</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Three feature callouts -->
+    <div class="rep-features">
+      <div class="rep-feature reveal">
+        <div class="rep-feature__icon">&#x1F3C6;</div>
+        <h3 class="rep-feature__title">Seasonal Leaderboards</h3>
+        <p class="rep-feature__body">Global, by category, by friends. Updated in real time.</p>
+      </div>
+      <div class="rep-feature reveal">
+        <div class="rep-feature__icon">&#x1F4CA;</div>
+        <h3 class="rep-feature__title">Full Accuracy Portfolio</h3>
+        <p class="rep-feature__body">Every position you have ever taken. Every result.</p>
+      </div>
+      <div class="rep-feature reveal">
+        <div class="rep-feature__icon">&#x1F525;</div>
+        <h3 class="rep-feature__title">Streak Tracking</h3>
+        <p class="rep-feature__body">7-day. 30-day. All-time. Consecutive correct positions compound your credibility.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── SECTION 8: CTA ─────────────────────────────────────────── -->
+<section class="cta-section" id="cta" aria-label="Early access sign-up">
+  <div class="container">
+    <span class="pre-label">Season 1 — Launching Q3 2025</span>
+    <h2>You have been right<br>all along.<br>Start getting paid for it.</h2>
+    <p class="sub">Join the waitlist. Be first when Season 1 opens.</p>
+
+    <div class="cta-success" role="status">You're in. We will be in touch. &#x1F1F3;&#x1F1EC;</div>
+
+    <form class="cta-form" novalidate aria-label="Early access sign-up form">
+      <input
+        class="cta-form__input"
+        type="email"
+        placeholder="Enter your email"
+        aria-label="Email address"
+        autocomplete="email"
+      >
+      <button type="button" class="cta-form__btn">Get Early Access &#x2192;</button>
+    </form>
+
+    <p class="cta-contact">
+      Or reach us at <a href="mailto:hello@myhunch.io">hello@myhunch.io</a>
+    </p>
+    <p class="cta-meta">Season 1 &nbsp;&#183;&nbsp; Q3 2025 &nbsp;&#183;&nbsp; Naira-native &nbsp;&#183;&nbsp; Secured payment</p>
+  </div>
+</section>
+
+</main>
+
+<!-- ── FOOTER ─────────────────────────────────────────────────── -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer__grid">
+
+      <div>
+        <a href="index.html" class="footer__logo">Hunch</a>
+        <p class="footer__tagline">Binary Opinion Market &nbsp;&#183;&nbsp; Nigeria-First &nbsp;&#183;&nbsp; 2025</p>
+        <p class="footer__email"><a href="mailto:hello@myhunch.io">hello@myhunch.io</a></p>
+        <p class="footer__disclaimer">
+          Participation involves financial risk. A 15% fee is charged on all wallet deposits.
+          Hunch does not guarantee returns.
+        </p>
+      </div>
+
+      <div>
+        <p class="footer__col-title">Product</p>
+        <ul class="footer__links">
+          <li><a href="how-it-works.html">How It Works</a></li>
+          <li><a href="markets.html">Live Markets</a></li>
+          <li><a href="leaderboard.html">Leaderboard</a></li>
+          <li><a href="profile.html">Profile</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer__col-title">Company</p>
+        <ul class="footer__links">
+          <li><a href="#cta">About Hunch</a></li>
+          <li><a href="mailto:hello@myhunch.io">Contact</a></li>
+          <li><a href="mailto:hello@myhunch.io">Partnerships</a></li>
+          <li><a href="mailto:hello@myhunch.io">Press</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer__col-title">Legal</p>
+        <ul class="footer__links">
+          <li><a href="#">Terms of Use</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Risk Disclosure</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer__bar">
+      <span>&#169; 2025 Hunch. All rights reserved.</span>
+      <span><a href="mailto:hello@myhunch.io">hello@myhunch.io</a> &nbsp;&#183;&nbsp; Nigeria &#x1F1F3;&#x1F1EC;</span>
+    </div>
+  </div>
+</footer>
+
+<script src="shared.js"></script>
+</body>
+</html>

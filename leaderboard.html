@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10B981">
+  <meta name="description" content="Hunch Leaderboard — see who calls it right on Nigeria's biggest debates. Rankings by accuracy, not just volume.">
+  <meta property="og:type"        content="website">
+  <meta property="og:title"       content="Leaderboard — Hunch">
+  <meta property="og:description" content="The market remembers who called it right. Rankings update after every resolved market. Accuracy over volume.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="shared.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <title>Leaderboard — Hunch</title>
+</head>
+<body>
+
+<!-- ── NAVIGATION ─────────────────────────────────────────────── -->
+<nav class="nav" role="navigation" aria-label="Main navigation">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo">Hunch</a>
+    <div class="nav__links">
+      <a href="how-it-works.html" class="nav__link">How It Works</a>
+      <a href="markets.html"      class="nav__link">Markets</a>
+      <a href="leaderboard.html"  class="nav__link active">Leaderboard</a>
+      <a href="index.html#cta" class="btn btn--primary btn--sm">Get Early Access</a>
+    </div>
+    <button class="nav__hamburger" aria-label="Open navigation menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="nav-overlay" role="dialog" aria-modal="true" aria-label="Navigation menu">
+  <button class="nav-overlay__close" aria-label="Close navigation menu">&#x2715;</button>
+  <a href="how-it-works.html" class="nav-overlay__link">How It Works</a>
+  <a href="markets.html"      class="nav-overlay__link">Markets</a>
+  <a href="leaderboard.html"  class="nav-overlay__link">Leaderboard</a>
+  <a href="index.html#cta" class="btn btn--primary">Get Early Access</a>
+</div>
+
+<main>
+
+<!-- ── HERO ───────────────────────────────────────────────────── -->
+<section class="page-hero" aria-label="Leaderboard hero">
+  <div class="container">
+    <span class="section-label">Leaderboard</span>
+    <h1 class="section-title" style="font-size:clamp(32px,4.5vw,52px);">The market remembers<br>who called it right.</h1>
+    <p class="section-sub section-sub--center">
+      Rankings update after every resolved market.
+      Accuracy over volume. Consistency over luck.
+    </p>
+    <div class="hero-stats">
+      <div class="hero-stat"><span>12,400+</span> Analysts</div>
+      <div class="hero-stat">Season 1 — Q3 2025</div>
+      <div class="hero-stat"><span>105</span> Markets Tracked</div>
+    </div>
+  </div>
+</section>
+
+<!-- ── LEADERBOARD TABLE ───────────────────────────────────────── -->
+<section class="section--sm" aria-label="Global rankings">
+  <div class="container">
+
+    <!-- Tabs -->
+    <nav class="filter-tabs lb-tabs" aria-label="Leaderboard filters" style="margin-bottom:24px;padding:0;">
+      <button class="filter-tab active" data-filter="global">&#x1F30D; Global</button>
+      <button class="filter-tab" data-filter="week">This Week</button>
+      <button class="filter-tab" data-filter="politics">&#x1F3DB;&#xFE0F; Politics</button>
+      <button class="filter-tab" data-filter="football">&#x26BD; Football</button>
+      <button class="filter-tab" data-filter="economy">&#x1F4B0; Economy</button>
+    </nav>
+
+    <div class="lb-wrap reveal">
+      <div style="overflow-x:auto;">
+        <table class="lb-table" role="table" aria-label="Analyst rankings">
+          <thead>
+            <tr>
+              <th style="width:60px;">Rank</th>
+              <th>Analyst</th>
+              <th>Tier</th>
+              <th>Accuracy</th>
+              <th>Markets</th>
+              <th>Streak</th>
+              <th>Earnings</th>
+            </tr>
+          </thead>
+          <tbody>
+
+            <!-- #1 -->
+            <tr>
+              <td class="lb-rank"><span class="lb-medal">&#x1F947;</span></td>
+              <td>
+                <div class="lb-name-cell">
+                  <div style="width:36px;height:36px;border-radius:50%;background:var(--green-dim);border:2px solid var(--green);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:var(--green);flex-shrink:0;">T</div>
+                  <a href="profile.html" class="lb-name" style="transition:color 0.2s;">Tunde_Analyst</a>
+                </div>
+              </td>
+              <td><span class="tier-badge tier-badge--expert">Expert</span></td>
+              <td class="lb-accuracy">78%</td>
+              <td style="color:var(--text-2);">142</td>
+              <td class="lb-streak">14 &#x1F525;</td>
+              <td class="lb-earnings">&#x20A6;124,500</td>
+            </tr>
+
+            <!-- #2 -->
+            <tr>
+              <td class="lb-rank"><span class="lb-medal">&#x1F948;</span></td>
+              <td>
+                <div class="lb-name-cell">
+                  <div style="width:36px;height:36px;border-radius:50%;background:rgba(59,130,246,0.12);border:2px solid #3B82F6;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#3B82F6;flex-shrink:0;">L</div>
+                  <span class="lb-name">LagosOracle</span>
+                </div>
+              </td>
+              <td><span class="tier-badge tier-badge--expert">Expert</span></td>
+              <td class="lb-accuracy">75%</td>
+              <td style="color:var(--text-2);">118</td>
+              <td class="lb-streak">9 &#x1F525;</td>
+              <td class="lb-earnings">&#x20A6;98,200</td>
+            </tr>
+
+            <!-- #3 -->
+            <tr>
+              <td class="lb-rank"><span class="lb-medal">&#x1F949;</span></td>
+              <td>
+                <div class="lb-name-cell">
+                  <div style="width:36px;height:36px;border-radius:50%;background:rgba(16,185,129,0.12);border:2px solid var(--green);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:var(--green);flex-shrink:0;">A</div>
+                  <span class="lb-name">AbujaCaller</span>
+                </div>
+              </td>
+              <td><span class="tier-badge tier-badge--senior">Senior</span></td>
+              <td class="lb-accuracy">73%</td>
+              <td style="color:var(--text-2);">97</td>
+              <td class="lb-streak">7 &#x1F525;</td>
+              <td class="lb-earnings">&#x20A6;76,400</td>
+            </tr>
+
+            <!-- #4 -->
+            <tr>
+              <td class="lb-rank" style="font-size:14px;">4</td>
+              <td>
+                <div class="lb-name-cell">
+                  <div style="width:36px;height:36px;border-radius:50%;background:rgba(245,158,11,0.12);border:2px solid #F59E0B;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#F59E0B;flex-shrink:0;">N</div>
+                  <span class="lb-name">NaijaForecast</span>
+                </div>
+              </td>
+              <td><span class="tier-badge tier-badge--senior">Senior</span></td>
+              <td class="lb-accuracy">71%</td>
+              <td style="color:var(--text-2);">134</td>
+              <td class="lb-streak">5</td>
+              <td class="lb-earnings">&#x20A6;88,100</td>
+            </tr>
+
+            <!-- #5 -->
+            <tr>
+              <td class="lb-rank" style="font-size:14px;">5</td>
+              <td>
+                <div class="lb-name-cell">
+                  <div style="width:36px;height:36px;border-radius:50%;background:rgba(124,58,237,0.12);border:2px solid #7C3AED;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#7C3AED;flex-shrink:0;">P</div>
+                  <span class="lb-name">PoliticsNG</span>
+                </div>
+              </td>
+              <td><span class="tier-badge tier-badge--senior">Senior</span></td>
+              <td class="lb-accuracy">70%</td>
+              <td style="color:var(--text-2);">89</td>
+              <td class="lb-streak">3</td>
+              <td class="lb-earnings">&#x20A6;61,300</td>
+            </tr>
+
+            <!-- #6 -->
+            <tr>
+              <td class="lb-rank" style="font-size:14px;">6</td>
+              <td>
+                <div class="lb-name-cell">
+                  <div style="width:36px;height:36px;border-radius:50%;background:rgba(16,185,129,0.12);border:2px solid var(--green);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:var(--green);flex-shrink:0;">F</div>
+                  <span class="lb-name">FootballProphet</span>
+                </div>
+              </td>
+              <td><span class="tier-badge tier-badge--mid">Mid</span></td>
+              <td class="lb-accuracy">69%</td>
+              <td style="color:var(--text-2);">156</td>
+              <td class="lb-streak">6</td>
+              <td class="lb-earnings">&#x20A6;92,700</td>
+            </tr>
+
+            <!-- #7 -->
+            <tr>
+              <td class="lb-rank" style="font-size:14px;">7</td>
+              <td>
+                <div class="lb-name-cell">
+                  <div style="width:36px;height:36px;border-radius:50%;background:rgba(59,130,246,0.12);border:2px solid #3B82F6;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#3B82F6;flex-shrink:0;">E</div>
+                  <span class="lb-name">EcoWatcher</span>
+                </div>
+              </td>
+              <td><span class="tier-badge tier-badge--mid">Mid</span></td>
+              <td class="lb-accuracy">68%</td>
+              <td style="color:var(--text-2);">74</td>
+              <td class="lb-streak">4</td>
+              <td class="lb-earnings">&#x20A6;44,200</td>
+            </tr>
+
+            <!-- #8 -->
+            <tr>
+              <td class="lb-rank" style="font-size:14px;">8</td>
+              <td>
+                <div class="lb-name-cell">
+                  <div style="width:36px;height:36px;border-radius:50%;background:rgba(245,158,11,0.12);border:2px solid #F59E0B;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#F59E0B;flex-shrink:0;">C</div>
+                  <span class="lb-name">ChidiAnalytics</span>
+                </div>
+              </td>
+              <td><span class="tier-badge tier-badge--mid">Mid</span></td>
+              <td class="lb-accuracy">67%</td>
+              <td style="color:var(--text-2);">91</td>
+              <td class="lb-streak">2</td>
+              <td class="lb-earnings">&#x20A6;55,600</td>
+            </tr>
+
+            <!-- #9 -->
+            <tr>
+              <td class="lb-rank" style="font-size:14px;">9</td>
+              <td>
+                <div class="lb-name-cell">
+                  <div style="width:36px;height:36px;border-radius:50%;background:rgba(124,58,237,0.12);border:2px solid #7C3AED;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#7C3AED;flex-shrink:0;">K</div>
+                  <span class="lb-name">KanoInsight</span>
+                </div>
+              </td>
+              <td><span class="tier-badge tier-badge--mid">Mid</span></td>
+              <td class="lb-accuracy">65%</td>
+              <td style="color:var(--text-2);">63</td>
+              <td class="lb-streak">8 &#x1F525;</td>
+              <td class="lb-earnings">&#x20A6;38,900</td>
+            </tr>
+
+            <!-- #10 -->
+            <tr>
+              <td class="lb-rank" style="font-size:14px;">10</td>
+              <td>
+                <div class="lb-name-cell">
+                  <div style="width:36px;height:36px;border-radius:50%;background:rgba(16,185,129,0.12);border:2px solid var(--green);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:var(--green);flex-shrink:0;">L</div>
+                  <span class="lb-name">LagosFC</span>
+                </div>
+              </td>
+              <td><span class="tier-badge tier-badge--rising">Rising</span></td>
+              <td class="lb-accuracy">64%</td>
+              <td style="color:var(--text-2);">112</td>
+              <td class="lb-streak">1</td>
+              <td class="lb-earnings">&#x20A6;67,100</td>
+            </tr>
+
+            <!-- #11 -->
+            <tr>
+              <td class="lb-rank" style="font-size:14px;">11</td>
+              <td>
+                <div class="lb-name-cell">
+                  <div style="width:36px;height:36px;border-radius:50%;background:rgba(107,114,128,0.15);border:2px solid #6B7280;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#9CA3AF;flex-shrink:0;">A</div>
+                  <span class="lb-name">AsoRockWatch</span>
+                </div>
+              </td>
+              <td><span class="tier-badge tier-badge--rising">Rising</span></td>
+              <td class="lb-accuracy">63%</td>
+              <td style="color:var(--text-2);">45</td>
+              <td class="lb-streak">5</td>
+              <td class="lb-earnings">&#x20A6;24,300</td>
+            </tr>
+
+            <!-- #12 -->
+            <tr>
+              <td class="lb-rank" style="font-size:14px;">12</td>
+              <td>
+                <div class="lb-name-cell">
+                  <div style="width:36px;height:36px;border-radius:50%;background:rgba(59,130,246,0.12);border:2px solid #3B82F6;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#3B82F6;flex-shrink:0;">N</div>
+                  <span class="lb-name">NairaBull</span>
+                </div>
+              </td>
+              <td><span class="tier-badge tier-badge--rising">Rising</span></td>
+              <td class="lb-accuracy">62%</td>
+              <td style="color:var(--text-2);">58</td>
+              <td class="lb-streak">3</td>
+              <td class="lb-earnings">&#x20A6;31,800</td>
+            </tr>
+
+            <!-- #13 -->
+            <tr>
+              <td class="lb-rank" style="font-size:14px;">13</td>
+              <td>
+                <div class="lb-name-cell">
+                  <div style="width:36px;height:36px;border-radius:50%;background:rgba(16,185,129,0.12);border:2px solid var(--green);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:var(--green);flex-shrink:0;">S</div>
+                  <span class="lb-name">SportsPundit</span>
+                </div>
+              </td>
+              <td><span class="tier-badge tier-badge--rising">Rising</span></td>
+              <td class="lb-accuracy">61%</td>
+              <td style="color:var(--text-2);">82</td>
+              <td class="lb-streak">—</td>
+              <td class="lb-earnings">&#x20A6;47,200</td>
+            </tr>
+
+            <!-- #14 -->
+            <tr>
+              <td class="lb-rank" style="font-size:14px;">14</td>
+              <td>
+                <div class="lb-name-cell">
+                  <div style="width:36px;height:36px;border-radius:50%;background:rgba(245,158,11,0.12);border:2px solid #F59E0B;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#F59E0B;flex-shrink:0;">C</div>
+                  <span class="lb-name">CultureCaster</span>
+                </div>
+              </td>
+              <td><span class="tier-badge tier-badge--rising">Rising</span></td>
+              <td class="lb-accuracy">60%</td>
+              <td style="color:var(--text-2);">37</td>
+              <td class="lb-streak">2</td>
+              <td class="lb-earnings">&#x20A6;19,400</td>
+            </tr>
+
+            <!-- #15 -->
+            <tr>
+              <td class="lb-rank" style="font-size:14px;">15</td>
+              <td>
+                <div class="lb-name-cell">
+                  <div style="width:36px;height:36px;border-radius:50%;background:rgba(107,114,128,0.15);border:2px solid #6B7280;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#9CA3AF;flex-shrink:0;">F</div>
+                  <span class="lb-name">FutureNigeria</span>
+                </div>
+              </td>
+              <td><span class="tier-badge tier-badge--rookie">Rookie</span></td>
+              <td class="lb-accuracy">59%</td>
+              <td style="color:var(--text-2);">28</td>
+              <td class="lb-streak">1</td>
+              <td class="lb-earnings">&#x20A6;14,100</td>
+            </tr>
+
+            <!-- ── "You" row ── -->
+            <tr class="lb-row--you">
+              <td class="lb-rank" style="font-size:13px;color:var(--text-3);">#247</td>
+              <td>
+                <div class="lb-name-cell">
+                  <div style="width:36px;height:36px;border-radius:50%;background:rgba(16,185,129,0.08);border:2px dashed var(--green);display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0;">&#x1F464;</div>
+                  <span class="lb-name" style="color:var(--green);">You</span>
+                </div>
+              </td>
+              <td><span class="tier-badge tier-badge--rookie">Rookie</span></td>
+              <td style="color:var(--text-3);font-weight:600;">—%</td>
+              <td style="color:var(--text-3);">0</td>
+              <td style="color:var(--text-3);">0</td>
+              <td>
+                <a href="index.html#cta" class="lb-you-cta">Start Building Your Record &#x2192;</a>
+              </td>
+            </tr>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── CATEGORY LEADERS ────────────────────────────────────────── -->
+<section class="section" style="background:var(--card);border-top:1px solid var(--card-border);" aria-label="Category leaders">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:40px;">
+      <span class="section-label">Category Rankings</span>
+      <h2 class="section-title">Top analysts by category.</h2>
+    </div>
+
+    <div class="cat-leaders-grid">
+
+      <!-- Politics -->
+      <div class="cat-leaders-card reveal">
+        <div class="cat-leaders-card__header" style="color:#A78BFA;">
+          <span>&#x1F3DB;&#xFE0F;</span> Politics
+        </div>
+        <div class="cat-leaders-card__row">
+          <span class="cat-leaders-card__pos">1</span>
+          <a href="profile.html" class="cat-leaders-card__name">Tunde_Analyst</a>
+          <span class="cat-leaders-card__acc">82%</span>
+        </div>
+        <div class="cat-leaders-card__row">
+          <span class="cat-leaders-card__pos">2</span>
+          <span class="cat-leaders-card__name">PoliticsNG</span>
+          <span class="cat-leaders-card__acc">79%</span>
+        </div>
+        <div class="cat-leaders-card__row">
+          <span class="cat-leaders-card__pos">3</span>
+          <span class="cat-leaders-card__name">AsoRockWatch</span>
+          <span class="cat-leaders-card__acc">76%</span>
+        </div>
+      </div>
+
+      <!-- Football -->
+      <div class="cat-leaders-card reveal">
+        <div class="cat-leaders-card__header" style="color:#10B981;">
+          <span>&#x26BD;</span> Football
+        </div>
+        <div class="cat-leaders-card__row">
+          <span class="cat-leaders-card__pos">1</span>
+          <span class="cat-leaders-card__name">FootballProphet</span>
+          <span class="cat-leaders-card__acc">81%</span>
+        </div>
+        <div class="cat-leaders-card__row">
+          <span class="cat-leaders-card__pos">2</span>
+          <span class="cat-leaders-card__name">SportsPundit</span>
+          <span class="cat-leaders-card__acc">74%</span>
+        </div>
+        <div class="cat-leaders-card__row">
+          <span class="cat-leaders-card__pos">3</span>
+          <span class="cat-leaders-card__name">LagosFC</span>
+          <span class="cat-leaders-card__acc">71%</span>
+        </div>
+      </div>
+
+      <!-- Economy -->
+      <div class="cat-leaders-card reveal">
+        <div class="cat-leaders-card__header" style="color:#3B82F6;">
+          <span>&#x1F4B0;</span> Economy
+        </div>
+        <div class="cat-leaders-card__row">
+          <span class="cat-leaders-card__pos">1</span>
+          <span class="cat-leaders-card__name">EcoWatcher</span>
+          <span class="cat-leaders-card__acc">83%</span>
+        </div>
+        <div class="cat-leaders-card__row">
+          <span class="cat-leaders-card__pos">2</span>
+          <a href="profile.html" class="cat-leaders-card__name">Tunde_Analyst</a>
+          <span class="cat-leaders-card__acc">79%</span>
+        </div>
+        <div class="cat-leaders-card__row">
+          <span class="cat-leaders-card__pos">3</span>
+          <span class="cat-leaders-card__name">NairaBull</span>
+          <span class="cat-leaders-card__acc">74%</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── SEASON INFO ──────────────────────────────────────────────── -->
+<section class="section" aria-label="Season information">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:40px;">
+      <span class="section-label">Season 1</span>
+      <h2 class="section-title">How the season works.</h2>
+    </div>
+
+    <div class="season-box reveal" style="max-width:640px;margin:0 auto 48px;">
+      <div class="season-box__item">
+        <span class="season-box__key">Season</span>
+        <span class="season-box__value">Season 1 — Q3 2025</span>
+      </div>
+      <div class="season-box__item">
+        <span class="season-box__key">Duration</span>
+        <span class="season-box__value">90 days</span>
+      </div>
+      <div class="season-box__item">
+        <span class="season-box__key">Total markets</span>
+        <span class="season-box__value">105+</span>
+      </div>
+      <div class="season-box__item">
+        <span class="season-box__key">Rankings reset</span>
+        <span class="season-box__value">End of season</span>
+      </div>
+      <div class="season-box__item">
+        <span class="season-box__key">Top 10 analysts</span>
+        <span class="season-box__value">Featured publicly</span>
+      </div>
+      <div class="season-box__item">
+        <span class="season-box__key">Ranked by</span>
+        <span class="season-box__value">Accuracy, then volume</span>
+      </div>
+    </div>
+
+    <div class="text-center">
+      <p style="font-size:15px;color:var(--text-2);margin-bottom:28px;">
+        Your record starts with your first position.<br>
+        Every market you call correctly compounds your ranking.
+      </p>
+      <a href="index.html#cta" class="btn btn--primary btn--lg">Get Early Access &#x2192;</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ── FOOTER ─────────────────────────────────────────────────── -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <a href="index.html" class="footer__logo">Hunch</a>
+        <p class="footer__tagline">Binary Opinion Market &nbsp;&#183;&nbsp; Nigeria-First &nbsp;&#183;&nbsp; 2025</p>
+        <p class="footer__email"><a href="mailto:hello@myhunch.io">hello@myhunch.io</a></p>
+        <p class="footer__disclaimer">Participation involves financial risk. A 15% fee is charged on all wallet deposits.</p>
+      </div>
+      <div>
+        <p class="footer__col-title">Product</p>
+        <ul class="footer__links">
+          <li><a href="how-it-works.html">How It Works</a></li>
+          <li><a href="markets.html">Live Markets</a></li>
+          <li><a href="leaderboard.html">Leaderboard</a></li>
+          <li><a href="profile.html">Profile</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer__col-title">Company</p>
+        <ul class="footer__links">
+          <li><a href="index.html#cta">About Hunch</a></li>
+          <li><a href="mailto:hello@myhunch.io">Contact</a></li>
+          <li><a href="mailto:hello@myhunch.io">Partnerships</a></li>
+          <li><a href="mailto:hello@myhunch.io">Press</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer__col-title">Legal</p>
+        <ul class="footer__links">
+          <li><a href="#">Terms of Use</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Risk Disclosure</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bar">
+      <span>&#169; 2025 Hunch. All rights reserved.</span>
+      <span><a href="mailto:hello@myhunch.io">hello@myhunch.io</a> &nbsp;&#183;&nbsp; Nigeria &#x1F1F3;&#x1F1EC;</span>
+    </div>
+  </div>
+</footer>
+
+<script src="shared.js"></script>
+</body>
+</html>

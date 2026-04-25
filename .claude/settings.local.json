@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Claude_Preview__preview_start",
+      "Bash(python3 -c \"import os; print\\(os.getcwd\\(\\)\\)\")",
+      "Bash(mkdir -p /tmp/hunch-preview/.claude)",
+      "Bash(cp /tmp/hunch-launch.json /tmp/hunch-preview/.claude/launch.json)",
+      "Read(//private/tmp/hunch-preview/.claude/**)"
+    ]
+  }
+}
